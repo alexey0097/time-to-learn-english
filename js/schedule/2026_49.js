@@ -618,7 +618,7 @@ const schedule_2026_49 = {
           "club": "International VIP",
           "link": "clubs/international-vip.html",
           "telegramLink": "https://t.me/MIEmoscow",
-          "place": "Soho Club",
+          "place": "Dry & Wet / Dvoyka",
           "online": false,
           "emoji": "🆕"
         },
