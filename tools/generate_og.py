@@ -21,6 +21,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OGDIR = os.path.join(ROOT, "img", "og")
 SITE = "https://alexey0097.github.io/time-to-learn-english"
 
+# Цвета взяты из metro.css (тёмная тема): --line, --alt, --yellow, --violet.
+# Один и тот же цвет идёт в подпись типа, линию дней недели и знак-часы в шапке.
 COLOR = {
     "Group Meetings": "#4cc764",
     "Speed Meetings": "#4cc764",
@@ -31,8 +33,9 @@ COLOR = {
 DAYS = [("Mon", "Mo"), ("Tue", "Tu"), ("Wed", "We"), ("Thu", "Th"),
         ("Fri", "Fr"), ("Sat", "Sa"), ("Sun", "Su")]
 
+# Логотип-часы из img/logo/station-clock-mask.svg, но в цвете клуба.
 CLOCK = ('<svg viewBox="0 0 100 100" width="30" height="30"><circle cx="50" cy="50" r="39" fill="none" '
-         'stroke="#4cc764" stroke-width="12"/><path d="M50 27 V50 L64 64" fill="none" stroke="#4cc764" '
+         'stroke="{color}" stroke-width="12"/><path d="M50 27 V50 L64 64" fill="none" stroke="{color}" '
          'stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
@@ -77,6 +80,7 @@ def build_html(c, base):
     week = "".join(
         '<li class="on">%s</li>' % ab if full in on else '<li>%s</li>' % ab
         for full, ab in DAYS)
+    clock = CLOCK.format(color=color)
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:'Unbounded';src:url('{base}metro/fonts/unbounded.woff') format('woff');font-weight:100 900;font-display:block;}}
 @font-face{{font-family:'Golos';src:url('{base}metro/fonts/golos-text.woff') format('woff');font-weight:100 900;font-display:block;}}
@@ -103,7 +107,7 @@ html,body{{width:1200px;height:630px;overflow:hidden;background:#121418}}
 </style></head><body>
 <div class="card"><img class="photo" src="{base + c['image']}">
 <div class="panel">
-  <div class="brand">{CLOCK}<span>Time to Learn English</span></div>
+  <div class="brand">{clock}<span>Time to Learn English</span></div>
   <div class="type">{html.escape(label)}</div>
   <div class="name">{html.escape(c['name'])}</div>
   <div class="sub">{html.escape(short_time(c.get('time','')))}</div>
