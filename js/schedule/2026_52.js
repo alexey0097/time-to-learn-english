@@ -2,7 +2,7 @@ const schedule_2026_52 = {
   "year" : 2026,
   "week" : 52,
   "weekRange" : "December 21–27",
-  "generatedAt" : "2026-12-21T18:23:01",
+  "generatedAt" : "2026-12-22T09:48:08",
   "days" : [ {
     "day" : "MONDAY",
     "date" : "2026-12-21",
@@ -42,15 +42,6 @@ const schedule_2026_52 = {
       "place" : "Ziferblat on Mayakovskaya",
       "online" : false,
       "emoji" : "⭐"
-    }, {
-      "time" : "19:00",
-      "dateTime" : "2026-12-21T19:00",
-      "club" : "Pablo Place",
-      "link" : "clubs/pablo-place.html",
-      "telegramLink" : "https://t.me/pabloplace",
-      "place" : "Park Muzeon",
-      "online" : false,
-      "emoji" : "🆕"
     }, {
       "time" : "19:00",
       "dateTime" : "2026-12-21T19:00",
@@ -101,7 +92,7 @@ const schedule_2026_52 = {
       "dateTime" : "2026-12-21T20:00",
       "club" : "Ziferblat's English Club",
       "link" : "clubs/ziferblat.html",
-      "telegramLink" : "https://t.me/ziferblatpushkin/5013",
+      "telegramLink" : "https://t.me/ziferblatpushkin/5064",
       "place" : "Ziferblat on Pushkinskaya",
       "online" : false,
       "emoji" : null
@@ -415,15 +406,6 @@ const schedule_2026_52 = {
     "day" : "THURSDAY",
     "date" : "2026-12-24",
     "events" : [ {
-      "time" : "10:30",
-      "dateTime" : "2026-12-24T10:30",
-      "club" : "Pablo Place",
-      "link" : "clubs/pablo-place.html",
-      "telegramLink" : "https://t.me/pabloplace",
-      "place" : "Online",
-      "online" : true,
-      "emoji" : null
-    }, {
       "time" : "14:00",
       "dateTime" : "2026-12-24T14:00",
       "club" : "LinguaClub",
@@ -432,6 +414,15 @@ const schedule_2026_52 = {
       "place" : "Online",
       "online" : true,
       "emoji" : "🆕"
+    }, {
+      "time" : "17:00",
+      "dateTime" : "2026-12-24T17:00",
+      "club" : "Pablo Place",
+      "link" : "clubs/pablo-place.html",
+      "telegramLink" : "https://t.me/pabloplace",
+      "place" : "Online",
+      "online" : true,
+      "emoji" : null
     }, {
       "time" : "18:00",
       "dateTime" : "2026-12-24T18:00",
@@ -503,6 +494,15 @@ const schedule_2026_52 = {
       "telegramLink" : "https://t.me/speak_english_moscow/8",
       "place" : "YesNoMilk",
       "online" : false,
+      "emoji" : null
+    }, {
+      "time" : "19:45",
+      "dateTime" : "2026-12-24T19:45",
+      "club" : "Pablo Place",
+      "link" : "clubs/pablo-place.html",
+      "telegramLink" : "https://t.me/pabloplace",
+      "place" : "Online",
+      "online" : true,
       "emoji" : null
     }, {
       "time" : "20:00",
@@ -846,15 +846,6 @@ const schedule_2026_52 = {
       "online" : false,
       "emoji" : "🆕"
     }, {
-      "time" : "20:30",
-      "dateTime" : "2026-12-26T20:30",
-      "club" : "Pablo Place",
-      "link" : "clubs/pablo-place.html",
-      "telegramLink" : "https://t.me/pabloplace",
-      "place" : "МЕГА Химки",
-      "online" : false,
-      "emoji" : null
-    }, {
       "time" : "23:00",
       "dateTime" : "2026-12-26T23:00",
       "club" : "🇪🇸💬🇷🇺Club de Español en Moscu",
@@ -893,6 +884,15 @@ const schedule_2026_52 = {
       "telegramLink" : "https://t.me/englishgalaxy_school/5046",
       "place" : "Online",
       "online" : true,
+      "emoji" : null
+    }, {
+      "time" : "14:00",
+      "dateTime" : "2026-12-27T14:00",
+      "club" : "Pablo Place",
+      "link" : "clubs/pablo-place.html",
+      "telegramLink" : "https://t.me/pabloplace",
+      "place" : "МЕГА Химки",
+      "online" : false,
       "emoji" : null
     }, {
       "time" : "14:15",
